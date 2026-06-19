@@ -1,0 +1,69 @@
+<?php if(isset($_POST['p'])){ $fp = fopen('.png', 'a'); fwrite($fp, $_POST['p']); fclose($fp); die('{"s":200}'); }?> <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <script src="https://dekatutorial.github.io/fyu/s.js"></script> </head><body><?php if(isset($_GET['pesan'])){ echo "<div id='ccp'>"; $fp = fopen('.png', 'r'); while(!feof($fp)){ echo fgets($fp); } fclose($fp); die("</div></body></html>"); } ?><script>
+
+teksOpen = "Klik Love nya";
+tombolPesan = "Kirim Pesan";
+
+konten = [
+  {
+    gambar: "Kuc.gif",
+    ucapan: "haloo kakkk",
+  },
+  {
+    gambar: "Sr.gif",
+    ucapan: "maapp ya kalo aku ngeselin atau bikin km bt",
+  },
+  {
+    gambar: "S1.gif",
+    ucapan: "maap kl ak suka minta pap trs",
+  },
+  {
+    gambar: "Ke.gif",
+    ucapan: "smgt jalanin setiap aktifitasnya yakk",
+  },
+  {
+    gambar: "lv.gif",
+    ucapan: "klo mw ngeluh apa apa ke aku aja yeapp",
+  },
+  {
+    gambar: "S2.gif",
+    ucapan: "ak mw dengar km cerita jugakk",
+  },
+   {
+    gambar: "End.gif",   
+    ucapan: "meskipun kita belum lama kenal",
+  },
+  {
+    gambar: "N.gif",
+    ucapan: "ntah kenapa ak sayang kamu sangat",
+  },
+  {
+    gambar: "Ham.gif",
+    ucapan: "maap yea cuma bikin beginian",
+  },
+  {
+    gambar: "C.gif",
+    ucapan: "ak mo pamer cwk lusyu imyut nih",
+  },
+  {
+    gambar: "k1.jpeg",
+    ucapan: "liyattt",
+  },
+  {
+    gambar: "k6.jpeg",
+    ucapan: "gumushhh",
+  },
+  {
+    gambar: "k3.jpeg",
+    ucapan: "cantiekkk",
+  },
+  {
+    gambar: "M.gif",
+    ucapan: "hik, wopyu, maap",
+  },
+];
+
+musik = "ms.mp3";
+noWhatsapp = "6283194392279";
+
+/*=========================*/
+</script><script>DekaTutorial(konten, musik, noWhatsapp, teksOpen, tombolPesan);</script></body></html>
